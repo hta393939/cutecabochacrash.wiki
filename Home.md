@@ -5,3 +5,31 @@
 
 
 - 多分 .gpb がデフォルト材質ではだめになった。
+
+
+## その他
+
+### ここのでは使ってない要素
+
+#### indexedDB 使えるらしい
+
+```javascript
+ENV.HSP_SYNC_DIR = '/save';
+```
+
+HSP3dish で書き出し
+
+```hsp3
+bsave "/save/touched", buf
+devcontrol "syncfs"
+```
+
+HSP3dish で読み取り
+
+```hsp3
+exist "/save/touched"
+if strsize > 0 {
+    buf = ""
+    bload "/save/touched", buf
+}
+```
