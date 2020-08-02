@@ -35,10 +35,10 @@ hgimg4 では v1.5 モデルを扱う。
 未記載
 サブチャンクの後に
 
-- 文字列
-- f
-- f
-- f
+- 文字列: #アクティブカメラ名
+- float: ambient red
+- float: ambient green
+- float: ambient blue
 
 ### メッシュチャンク
 
