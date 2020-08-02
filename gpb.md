@@ -5,6 +5,10 @@
 - ボーンモーション格納可能
 - 材質は名称指定
 
+http://dev.onionsoft.net/trac/openhsp/browser/trunk/hsp3dish/gameplay/src/Bundle.cpp
+
+↑ここでも読める。
+
 ### ファイルフォーマット
 
 文字列は Little Endian のバイト数 と 中身 の連続。
